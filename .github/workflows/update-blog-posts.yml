@@ -1,0 +1,32 @@
+name: Update blog posts
+
+on:
+  schedule:
+    - cron: '43 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-refresh
+  cancel-in-progress: false
+
+jobs:
+  update-blog-posts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Refresh the Latest Blog Posts list
+        run: node .github/scripts/update-blog-posts.mjs
+      - name: Commit when the list changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo 'No post changed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898276+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: refresh the latest blog posts' -- README.md
+          git push
