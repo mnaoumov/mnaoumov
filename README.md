@@ -12,15 +12,15 @@ I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. He
 
 | Plugin                                                                                         | Stars | Description                                              |
 |------------------------------------------------------------------------------------------------|------:|----------------------------------------------------------|
-| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location)  |   166 | Customize attachment paths with variables like Typora     |
-| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                  |   149 | Run JavaScript/TypeScript scripts directly inside Obsidian |
+| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location)  |   173 | Customize attachment paths with variables like Typora     |
+| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                  |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
 | [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                     |
-| [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    70 | Gitignore-style syntax for excluded files                |
+| [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                |
 | [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    57 | Angle bracket links and relative link management         |
 | [Backlink Cache](https://github.com/mnaoumov/obsidian-backlink-cache)                         |    54 | Speed up backlink resolution with caching                |
 | [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    48 | Rename notes while preserving link titles                |
 
-See the full list at [obsidian-resources](https://github.com/mnaoumov/obsidian-resources).
+See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 
 ## Other Projects
 
@@ -36,6 +36,19 @@ See the full list at [obsidian-resources](https://github.com/mnaoumov/obsidian-r
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=node.js&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?logo=obsidian&logoColor=white)
+
+## See also
+
+| Project | Features | How this profile README differs |
+| --- | --- | --- |
+| [`Awesome GitHub Profile README`](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | Curated catalogue of profile READMEs by category; list of profile tools and add-ons | Catalogue of profiles like this one; this is one hand-written profile |
+| [`Blog Post Workflow`](https://github.com/gautamkrishnar/blog-post-workflow) | GitHub Action; writes the latest posts of an RSS feed into a README on a schedule | Covers a part this profile lacks; this profile links the blog but lists no posts |
+| [`GitHub Profile README Generator`](https://github.com/rahuldkjain/github-profile-readme-generator) | Web form that writes a profile README; add-ons such as stats cards, visitor counter, skill icons | Same goal; this profile is hand-written around a curated project table, with no third-party image add-ons |
+| [`GitHub Readme Stats`](https://github.com/anuraghazra/github-readme-stats) | Hosted SVG cards; stars, commits, top languages, pinned repositories | Covers part of the same goal; this profile states stars in a table, with no image service |
+| [`Metrics`](https://github.com/lowlighter/metrics) | GitHub Action rendering an SVG infographic; 30+ plugins such as languages, activity, stars, RSS | Covers part of the same goal; this profile uses no generated images |
+| [`readme-scribe`](https://github.com/muesli/readme-scribe) | GitHub Action filling README templates with live GitHub data; repositories, stars, releases | Covers part: this profile's star counts are written by hand |
+
+Last searched for similar projects on 2026-11-27.
 
 ## Filing an issue (for AI agents and humans)
 
