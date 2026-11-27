@@ -10,15 +10,19 @@ Software engineer based in Queretaro, Mexico. I build tools for [Obsidian](https
 
 I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. Here are some highlights:
 
-| Plugin                                                                                         | Stars | Description                                              |
-|------------------------------------------------------------------------------------------------|------:|----------------------------------------------------------|
-| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location)  |   173 | Customize attachment paths with variables like Typora     |
-| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                  |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
-| [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                     |
-| [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                |
-| [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    57 | Angle bracket links and relative link management         |
-| [Backlink Cache](https://github.com/mnaoumov/obsidian-backlink-cache)                         |    54 | Speed up backlink resolution with caching                |
-| [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    48 | Rename notes while preserving link titles                |
+<!-- plugin-stars:start -->
+
+| Plugin                                                                                        | Stars | Description                                                |
+|-----------------------------------------------------------------------------------------------|------:|------------------------------------------------------------|
+| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location) |   173 | Customize attachment paths with variables like Typora      |
+| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                 |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
+| [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                       |
+| [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                  |
+| [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    57 | Angle bracket links and relative link management           |
+| [Backlink Cache](https://github.com/mnaoumov/obsidian-backlink-cache)                         |    54 | Speed up backlink resolution with caching                  |
+| [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    48 | Rename notes while preserving link titles                  |
+
+<!-- plugin-stars:end -->
 
 See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 
@@ -46,7 +50,7 @@ See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 | [`GitHub Profile README Generator`](https://github.com/rahuldkjain/github-profile-readme-generator) | Web form that writes a profile README; add-ons such as stats cards, visitor counter, skill icons | Same goal; this profile is hand-written around a curated project table, with no third-party image add-ons |
 | [`GitHub Readme Stats`](https://github.com/anuraghazra/github-readme-stats) | Hosted SVG cards; stars, commits, top languages, pinned repositories | Covers part of the same goal; this profile states stars in a table, with no image service |
 | [`Metrics`](https://github.com/lowlighter/metrics) | GitHub Action rendering an SVG infographic; 30+ plugins such as languages, activity, stars, RSS | Covers part of the same goal; this profile uses no generated images |
-| [`readme-scribe`](https://github.com/muesli/readme-scribe) | GitHub Action filling README templates with live GitHub data; repositories, stars, releases | Covers part: this profile's star counts are written by hand |
+| [`readme-scribe`](https://github.com/muesli/readme-scribe) | GitHub Action filling README templates with live GitHub data; repositories, stars, releases | Covers part: this profile refreshes only its plugin table's star counts, with a small scheduled workflow and no template engine |
 
 Last searched for similar projects on 2026-11-27.
 
