@@ -34,6 +34,20 @@ See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 - [headless-run](https://github.com/mnaoumov/headless-run) -- Windows launcher with no console window, for Task Scheduler and similar: exact command lines, exit codes and process-tree lifetime control
 - [typescript-template](https://github.com/mnaoumov/typescript-template) -- Strict TypeScript project template with ESLint, dprint, commitlint, and full CI
 
+## Latest Blog Posts
+
+<!-- blog-posts:start -->
+
+- [Debugging Obsidian plugins in VS Code](https://mnaoumov.dev/posts/2026-11-03-debugging-obsidian-plugins-in-vs-code/) - 2026-11-03
+- [Switch between three keyboard languages](https://mnaoumov.dev/posts/2023-12-17-switch-between-three-keyboard-languages/) - 2023-12-17
+- [Regex to find the end of file (EOF) in Visual Studio Code](https://mnaoumov.dev/posts/2023-01-31-regex-to-find-the-end-of-file-eof-in-visual-studio-code/) - 2023-01-31
+- [PowerShell Predictive IntelliSense](https://mnaoumov.dev/posts/2022-11-21-powershell-predictive-intellisense/) - 2022-11-21
+- [Space Cadet Pinball Remake](https://mnaoumov.dev/posts/2022-06-30-space-cadet-pinball-remake/) - 2022-06-30
+
+<!-- blog-posts:end -->
+
+See all posts at [mnaoumov.dev](https://mnaoumov.dev/).
+
 ## Tech
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -46,7 +60,7 @@ See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 | Project | Features | How this profile README differs |
 | --- | --- | --- |
 | [`Awesome GitHub Profile README`](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | Curated catalogue of profile READMEs by category; list of profile tools and add-ons | Catalogue of profiles like this one; this is one hand-written profile |
-| [`Blog Post Workflow`](https://github.com/gautamkrishnar/blog-post-workflow) | GitHub Action; writes the latest posts of an RSS feed into a README on a schedule | Covers a part this profile lacks; this profile links the blog but lists no posts |
+| [`Blog Post Workflow`](https://github.com/gautamkrishnar/blog-post-workflow) | GitHub Action; writes the latest posts of an RSS feed into a README on a schedule | Same goal for the posts list; this profile fills it with its own small scheduled script, with no third-party action |
 | [`GitHub Profile README Generator`](https://github.com/rahuldkjain/github-profile-readme-generator) | Web form that writes a profile README; add-ons such as stats cards, visitor counter, skill icons | Same goal; this profile is hand-written around a curated project table, with no third-party image add-ons |
 | [`GitHub Readme Stats`](https://github.com/anuraghazra/github-readme-stats) | Hosted SVG cards; stars, commits, top languages, pinned repositories | Covers part of the same goal; this profile states stars in a table, with no image service |
 | [`Metrics`](https://github.com/lowlighter/metrics) | GitHub Action rendering an SVG infographic; 30+ plugins such as languages, activity, stars, RSS | Covers part of the same goal; this profile uses no generated images |
