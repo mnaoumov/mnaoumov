@@ -14,11 +14,11 @@ I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. He
 
 | Plugin                                                                                        | Stars | Description                                                |
 |-----------------------------------------------------------------------------------------------|------:|------------------------------------------------------------|
-| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location) |   173 | Customize attachment paths with variables like Typora      |
+| [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location) |   174 | Customize attachment paths with variables like Typora      |
 | [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                 |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
 | [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                       |
 | [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                  |
-| [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    57 | Angle bracket links and relative link management           |
+| [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    58 | Angle bracket links and relative link management           |
 | [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    48 | Rename notes while preserving link titles                  |
 | [Advanced Metadata Cache](https://github.com/mnaoumov/obsidian-advanced-metadata-cache)       |     5 | Indexed backlinks and vault lookups, no rescans            |
 
