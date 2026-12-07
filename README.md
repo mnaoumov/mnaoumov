@@ -19,7 +19,7 @@ I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. He
 | [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                       |
 | [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                  |
 | [Better Markdown Links](https://github.com/mnaoumov/obsidian-better-markdown-links)           |    58 | Angle bracket links and relative link management           |
-| [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    48 | Rename notes while preserving link titles                  |
+| [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    50 | Rename notes while preserving link titles                  |
 | [Advanced Metadata Cache](https://github.com/mnaoumov/obsidian-advanced-metadata-cache)       |     5 | Indexed backlinks and vault lookups, no rescans            |
 
 <!-- plugin-stars:end -->
