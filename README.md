@@ -18,7 +18,7 @@ I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. He
 | [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                 |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
 | [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                       |
 | [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                  |
-| [Advanced Link Format](https://github.com/mnaoumov/obsidian-better-markdown-links)            |    59 | Link formats, link titles and bulk link conversion         |
+| [Advanced Link Format](https://github.com/mnaoumov/obsidian-better-markdown-links)            |    60 | Link formats, link titles and bulk link conversion         |
 | [Smart Rename](https://github.com/mnaoumov/obsidian-smart-rename)                             |    50 | Rename notes while preserving link titles                  |
 | [Advanced Metadata Cache](https://github.com/mnaoumov/obsidian-advanced-metadata-cache)       |     5 | Indexed backlinks and vault lookups, no rescans            |
 
