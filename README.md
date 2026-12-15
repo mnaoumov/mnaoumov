@@ -15,7 +15,7 @@ I maintain **20+** Obsidian plugins and tools with **1,000+** combined stars. He
 | Plugin                                                                                        | Stars | Description                                                |
 |-----------------------------------------------------------------------------------------------|------:|------------------------------------------------------------|
 | [Custom Attachment Location](https://github.com/mnaoumov/obsidian-custom-attachment-location) |   174 | Customize attachment paths with variables like Typora      |
-| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                 |   148 | Run JavaScript/TypeScript scripts directly inside Obsidian |
+| [CodeScript Toolkit](https://github.com/mnaoumov/obsidian-codescript-toolkit)                 |   149 | Run JavaScript/TypeScript scripts directly inside Obsidian |
 | [Frontmatter Markdown Links](https://github.com/mnaoumov/obsidian-frontmatter-markdown-links) |    86 | Markdown link support in frontmatter                       |
 | [Advanced Exclude](https://github.com/mnaoumov/obsidian-advanced-exclude)                     |    73 | Gitignore-style syntax for excluded files                  |
 | [Advanced Link Format](https://github.com/mnaoumov/obsidian-better-markdown-links)            |    60 | Link formats, link titles and bulk link conversion         |
