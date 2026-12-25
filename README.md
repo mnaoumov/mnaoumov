@@ -38,11 +38,11 @@ See the full list at [Obsidian resources](https://mnaoumov.dev/obsidian/).
 
 <!-- blog-posts:start -->
 
+- [Two tests for a rule](https://mnaoumov.dev/posts/2026-12-24-two-tests-for-a-rule/) - 2026-12-24
 - [Debugging Obsidian plugins in VS Code](https://mnaoumov.dev/posts/2026-11-03-debugging-obsidian-plugins-in-vs-code/) - 2026-11-03
 - [Switch between three keyboard languages](https://mnaoumov.dev/posts/2023-12-17-switch-between-three-keyboard-languages/) - 2023-12-17
 - [Regex to find the end of file (EOF) in Visual Studio Code](https://mnaoumov.dev/posts/2023-01-31-regex-to-find-the-end-of-file-eof-in-visual-studio-code/) - 2023-01-31
 - [PowerShell Predictive IntelliSense](https://mnaoumov.dev/posts/2022-11-21-powershell-predictive-intellisense/) - 2022-11-21
-- [Space Cadet Pinball Remake](https://mnaoumov.dev/posts/2022-06-30-space-cadet-pinball-remake/) - 2022-06-30
 
 <!-- blog-posts:end -->
 
